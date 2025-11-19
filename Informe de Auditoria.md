@@ -6,6 +6,7 @@
 **Ubicación:** Tacna, Tacna, Tacna, Perú<br>
 **Período auditado:** Desde: 19/11/2025 - Hasta 19/11/2025<br>
 **Equipo Auditor:** Jesus H. Escalante Alanoca (Auditor)<br>
+**Repositorio GitHub:** https://github.com/JesusEscalante/AUDITORIA_EXAMEN_3.git<br>
 **Fecha del informe:** 19/11/2025<br>
 
 
